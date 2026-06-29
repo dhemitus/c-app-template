@@ -8,6 +8,6 @@ int main() {
     printf("✅ Final add Result: %d\n", result);
     result = math_sub(200, 100);
     printf("✅ Final sub Result: %d\n", result);
-    mylib_internal_helper(5); // ❌ Linker Error: Symbol not found if uncommented
+//    mylib_internal_helper(5); // ❌ Linker Error: Symbol not found if uncommented
     return 0;
 }

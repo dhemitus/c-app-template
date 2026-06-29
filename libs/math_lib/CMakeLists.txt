@@ -16,4 +16,4 @@ target_include_directories(math_lib
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
 )
 
-target_link_libraries(math_lib PUBLIC utils_lib) 
+target_link_libraries(math_lib PRIVATE utils_lib) 
